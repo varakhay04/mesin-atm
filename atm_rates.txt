@@ -1,0 +1,47 @@
+{
+    "ATM BCA": {
+        "TransferSupport": [
+            "GPN",
+            "VISA"
+        ],
+        "Rate Transfer": {
+            "BCA": 0,
+            "BRI": 2500,
+            "Mandiri": 1500,
+            "VISA": 0
+        }
+    },
+    "ATM BRI": {
+        "TransferSupport": [
+            "ATM Bersama",
+            "GPN"
+        ],
+        "Rate Transfer": {
+            "BRI": 0,
+            "BCA": 3500,
+            "Mandiri": 2500
+        }
+    },
+    "ATM Mandiri": {
+        "TransferSupport": [
+            "ATM Bersama",
+            "VISA"
+        ],
+        "Rate Transfer": {
+            "Mandiri": 0,
+            "BRI": 2000,
+            "BCA": 4500,
+            "VISA": 1000
+        }
+    },
+    "ATM Visa": {
+        "TransferSupport": [
+            "VISA"
+        ],
+        "Rate Transfer": {
+            "BCA": 1000,
+            "Mandiri": 1000,
+            "VISA": 0
+        }
+    }
+}

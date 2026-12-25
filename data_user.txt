@@ -1,0 +1,50 @@
+{
+    "budi": {
+        "password": "budi123",
+        "rekening": "1111",
+        "pin": "1111",
+        "saldo": 28000,
+        "jenis_atm": "Visa",
+        "is_blocked": false
+    },
+    "Agus": {
+        "password": "agus123",
+        "rekening": "2222",
+        "pin": "2222",
+        "saldo": 66000,
+        "jenis_atm": "BCA",
+        "is_blocked": false
+    },
+    "Andri": {
+        "password": "andri123",
+        "rekening": "3333",
+        "pin": "3333",
+        "saldo": 46500,
+        "jenis_atm": "BRI",
+        "is_blocked": true
+    },
+    "bintang": {
+        "password": "bintangbesar",
+        "rekening": "123456789",
+        "pin": "7766",
+        "saldo": 64000,
+        "jenis_atm": "Mandiri",
+        "is_blocked": false
+    },
+    "bulan": {
+        "password": "123456",
+        "rekening": "123456",
+        "pin": "1261",
+        "saldo": 111000,
+        "jenis_atm": "Mandiri",
+        "is_blocked": false
+    },
+    "apel": {
+        "password": "4567",
+        "rekening": "987654321",
+        "pin": "0987",
+        "saldo": 20000,
+        "jenis_atm": "BRI",
+        "is_blocked": false
+    }
+}
